@@ -28,7 +28,7 @@ The next step is to run the API. This can be done by first building the docker i
 
 ```bash
 docker build -t simplyvc/polkadot_api_server:1.23.1 .
-docker run -p 3000:3000 -v ./config:/opt/polkadot_api_server/config:ro -d simplyvc/polkadot_api_server:1.23.1
+docker run -p 3000:3000 -v $PWD/config:/opt/polkadot_api_server/config:ro -d simplyvc/polkadot_api_server:1.23.1
 ```
 
 The last command above will run the API server on port 3000, this can be modified by replacing `3000:3000` with `<CUSTOM_PORT>:3000`
