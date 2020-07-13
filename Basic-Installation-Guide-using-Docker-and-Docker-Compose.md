@@ -76,7 +76,7 @@ To confirm that all components are running (UI, mongodb, redis) please use this 
 Note that:
 * By default the UI will run on port 9000, MongoDB on port 27017, and Redis on port 6379. These can be modified from the `.env` file in the project directory
 
-You can now set-up the alerter using the `Settings→Main`, `Settings→Nodes` and `Settings→Repos` pages in the UI, whereby each page will create a respective config. Please use the pages in the order they were mentioned.
+You can now set-up the alerter using the `Settings → Main`, `Settings → Nodes` and `Settings → Repos` pages in the UI, whereby each page will create a respective config. Please use the pages in the order they were mentioned.
 
 The next step is to build the alerter container and run it using `docker-compose`:
 
