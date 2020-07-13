@@ -4,11 +4,11 @@ This guide assumes that you have Node.js, npm, Python, Docker and Docker-Compose
 
 Make sure that your nodes are running with the following flags
 
-`--pruning=archive --ws-port=9944 --ws-external` `--rpc-cors=all`
+`--pruning=archive --ws-port=9944 --ws-external --rpc-cors=all`
 
 As of v0.7.10, the Validator must be run with these flags instead:
 
-`--pruning=archive --ws-port=9944 --unsafe-ws-external` `--rpc-cors=all`
+`--pruning=archive --ws-port=9944 --unsafe-ws-external --rpc-cors=all`
 
 The next step is to clone the repository and navigate into the project directory:
 
